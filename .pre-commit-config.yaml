@@ -1,0 +1,41 @@
+# One hook runner for both languages. Only fast checks belong here, meaning
+# formatting, obvious breakage, and strict typing on the backend. The full
+# suite (tests, tsc, ESLint) belongs to CI, so a commit never waits on it.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: [--maxkb=512]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.2
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+        files: ^backend/
+      - id: ruff-format
+        files: ^backend/
+
+  - repo: local
+    hooks:
+      - id: mypy
+        name: mypy (strict)
+        entry: uv run --directory backend mypy
+        language: system
+        files: ^backend/.*\.py$
+        pass_filenames: false
+
+      - id: prettier
+        name: prettier
+        entry: prettier --write
+        language: node
+        additional_dependencies: ["prettier@3.8.1"]
+        files: ^frontend/
+        exclude: ^frontend/src/routeTree\.gen\.ts$
+        types_or: [ts, tsx, javascript, jsx, css, json, markdown, yaml]
