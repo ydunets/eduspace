@@ -15,5 +15,18 @@ docs/reference/examples/
 # Course material: copyrighted slides do not belong in version control.
 *.pdf
 
-# Slice 1 extends this file with the Python and Node entries once the
-# backend and frontend projects are scaffolded.
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
