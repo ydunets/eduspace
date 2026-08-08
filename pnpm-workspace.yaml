@@ -1,0 +1,11 @@
+# The monorepo root owns the workspace, so one lockfile covers every package.
+# Slice 2 adds the Playwright package here as `e2e`.
+packages:
+  - frontend
+
+# Native build scripts are opt-in under pnpm 11. esbuild and lightningcss are
+# Vite's own toolchain; unrs-resolver backs the ESLint import resolver.
+allowBuilds:
+  esbuild: true
+  lightningcss: true
+  unrs-resolver: true
