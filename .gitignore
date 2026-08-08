@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Obsidian: the project vault is study material, not source. It stays on
+# disk and reaches docs/ through a relative symlink, but it is not tracked.
+notes/
+.obsidian/
+
+# Vendored RefactoringGuru examples: licensed CC BY-NC-ND 4.0, whose
+# NonCommercial and NoDerivatives terms are incompatible with redistribution
+# through a public repository. They stay on disk for local reading; docs/README.md
+# records the two clone commands that restore them.
+docs/reference/examples/
+
+# Course material: copyrighted slides do not belong in version control.
+*.pdf
+
+# Slice 1 extends this file with the Python and Node entries once the
+# backend and frontend projects are scaffolded.
