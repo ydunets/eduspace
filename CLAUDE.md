@@ -1,6 +1,9 @@
 # EduSpace Project Rules
 
+Domain glossary: CONTEXT.md. Every term in it means one thing; use those
+words and no synonyms.
 Architecture and decisions: docs/ideas/eduspace-architecture.md.
+Decision records: docs/adr/.
 Path-scoped rules: .claude/rules/code-rules-backend.md (Python) and
 .claude/rules/code-rules-frontend.md (TypeScript, e2e).
 Design-pattern reference: docs/reference/design-patterns.md.

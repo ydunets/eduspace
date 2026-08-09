@@ -12,9 +12,21 @@ made everywhere, and no copy is ever out of date.
 
 - [EduSpace Architecture](ideas/eduspace-architecture.md) records what the
   product is and whom it serves, the agreed stack, the repository layout,
-  the architectural principles, the working method, the seven delivery
-  slices, and the assumptions still to be tested. It is the document to read
-  first, because every other decision refers back to it.
+  the architectural principles, the working method, the delivery slices, and
+  the assumptions still to be tested. It is the document to read first,
+  because every other decision refers back to it.
+- [CONTEXT.md](../CONTEXT.md) is the domain glossary. It defines each term in
+  one or two sentences and names the synonyms to avoid, so that the code, the
+  tests and these documents all use the same word for the same thing.
+
+## Decision Records
+
+Each record states a decision that is hard to reverse, that a reader would
+otherwise find surprising, and that was chosen over genuine alternatives.
+
+- [0001 Authentication implemented in FastAPI](adr/0001-authentication-in-fastapi.md)
+- [0002 Hand-authored CSS](adr/0002-hand-authored-css.md)
+- [0003 Vendored examples excluded from version control](adr/0003-examples-excluded-from-version-control.md)
 
 ## Study References
 
